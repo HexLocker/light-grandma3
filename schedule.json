@@ -2,11 +2,11 @@
   "queue": "4",
   "subqueue": "4.1",
   "date": "19.12.2026",
-  "updated": "19.12.2026 о 04:00",
-  "currentStatus": "on",
+  "updated": "19.12.2026 о 10:30",
+  "currentStatus": "off",
   "nextChange": {
-    "time": "08:00",
-    "status": "off"
+    "time": "12:00",
+    "status": "on"
   },
   "periods": [
     {
@@ -36,6 +36,6 @@
     }
   ],
   "sourceUrl": "https://www.ztoe.com.ua/unhooking-search.php",
-  "checkedAt": "04:30",
+  "checkedAt": "10:38",
   "isToday": true
 }
